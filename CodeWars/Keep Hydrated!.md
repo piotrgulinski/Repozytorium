@@ -24,6 +24,6 @@ time = 11.8 ----> litres = 5
 
 ```c
 int litres(double time) {
-    return 0;
+    return time * 0.5;
 }
 ```
